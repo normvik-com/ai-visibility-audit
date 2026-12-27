@@ -1,0 +1,14 @@
+# Example AI access and citation policy
+Site: https://example.com
+LLM guide: https://example.com/llms.txt
+Full reference: https://example.com/llms-full.txt
+Robots policy: https://example.com/robots.txt
+Sitemap: https://example.com/sitemap.xml
+Contact: hello@example.com
+
+Policy:
+- Search and user-triggered AI agents are allowed on public pages.
+- Training crawlers are allowed on public pages, except /private/.
+- /private/ is disallowed for every user agent.
+- Public pages may be indexed and cited with their canonical URLs.
+- Do not merge datasets or dates without checking the source page.

@@ -1,0 +1,22 @@
+# Example Site
+
+> One paragraph that says what this site is and who it is for.
+
+Canonical: https://example.com/
+Languages: English, Russian
+Contact: hello@example.com
+Sitemap: https://example.com/sitemap.xml
+
+## Guides
+
+- [Guide name](https://example.com/guides/guide-name/)
+- [Another guide](https://example.com/guides/another-guide/)
+
+## Tools
+
+- [Interactive tool](https://example.com/tools/tool-name/)
+
+## Facts
+
+- Last updated: [YYYY-MM-DD]
+- Data source and scope: [source and scope]
